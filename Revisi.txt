@@ -1,0 +1,34 @@
+1.ingin mengetahui daftar piutang & hutang berdasarkan customer/supplier,tgl,bln,tahun,salesman,kota (skrg yg ada cuma berdasarkan salesman aja)
+
+2.di menu penjualan (klau mau buat nota) tlg d tampilkan satuan quantity nya
+
+3.di menu pembayaran piutang tlg d tambahkan nota tsb salesnya siapa, DONE.
+
+4.klo mau revisi nota yg d kolom % tdk berfungsi. DONE
+
+5.komisi sales jg blm berfungsi
+
+6.di penjualan abis bikin nota tdk bs lgs print spt yg dulu2 - Done
+
+7.di penjualan tlg d ksih edit customer..jd klo mau ngedit apapun ttg customer tsb gak usah buka lg d menu lain..krn klo sdh ngetik nota kan hilang
+
+8.di penjualan klo misalkan exp nya tdk d isi munculnya s printer diambil (pdhl tdk d ketik d ambil) itu tlg dihilangkan mas..klo xp tdk d isi d kosongi aja DONE
+
+9.di retur penjualan kolom search blm berfungsi..tlg d fungsikan mas
+
+10.di penyesuaian stok jika d isi stok realnya 0 (nol) kolom keterangan dan save nya tdk berfungsi,tlg d fungsikan
+
+11.di penyesuaian stok stlh d sesuaikan,opsinya juga tdk berfungsi jd statusnya msh pending
+
+12.di migrasi produk bagaimana cara mengisi petugas?diambil dr master apa? Perusahaan, Pegawai
+
+13.stlh migrasi produk klo barang itu d ambil lagi caranya merubah bagaimana? apa bisa d tampilkan histori migrasinya?
+
+14.d penjualan tlg bisa lgs ketik nama brg tanpa mengisi data2 dahulu krn buat mempercepat buat nota tanpa buka laporan stok dahulu
+
+15.penjualan klo jual modal tlg d warning dan bisa tetap d jalankan hanya dgn passw sy aja
+Dan penjualan tlg diset min +5% dr hrg modal jika jual d bawah 5% dr hrg modal sama spt td d warning dan hanya dgn passw sy aja yg bisa lanjutkan..(brarti sy sdh acc)tlg d ksih keterangan jg sdh acc
+
+16.klo ada edit nota bisa gak mas d tampilkan riwayatnya krn itu mempengaruhi komisi sales jg, riwayat yg bagaimana?
+
+17.dilaporan penjualan periodenya kok tertulis underfined-underfined pdhl sdh d ketik tgl awal dan akhir. besok
